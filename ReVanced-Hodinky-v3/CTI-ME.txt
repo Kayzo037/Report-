@@ -1,0 +1,8 @@
+ReVanced hledani z hodinek
+
+Dve aplikace:
+- watch-debug.apk do Xiaomi Watch 2 Pro
+- phone-debug.apk do mobilu
+
+Na hodinkach napises nebo nadiktujes pisnicku. Mobil ji vyhleda v ReVanced Music, pripadne v oficialnim YouTube Music.
+Hodinky a mobil musi byt propojene pres Bluetooth/Wi-Fi.
